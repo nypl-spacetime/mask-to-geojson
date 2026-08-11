@@ -16,7 +16,7 @@
   "author": "Bert Spaan",
   "license": "MIT",
   "devDependencies": {
-    "standard": "^10.0.3",
+    "standard": "^17.1.2",
     "tape": "^4.8.0"
   },
   "dependencies": {
